@@ -10,7 +10,8 @@
       '.vbc-whatsapp{position:fixed;right:20px;bottom:150px;z-index:8000;width:54px;height:54px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(37,211,102,.45);transition:transform .2s}' +
       '.vbc-whatsapp:hover{transform:scale(1.08)}' +
       '.vbc-whatsapp svg{width:30px;height:30px;fill:#fff}' +
-      '@media(max-width:600px){.vbc-whatsapp{width:48px;height:48px;bottom:140px;right:14px}}';
+      '@media(max-width:600px){.vbc-whatsapp{width:48px;height:48px;bottom:140px;right:14px}}' +
+      'body:has(.nav__links.open) .vbc-whatsapp{display:none}';
     document.head.appendChild(css);
 
     var a = document.createElement('a');
