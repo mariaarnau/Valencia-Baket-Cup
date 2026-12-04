@@ -1,37 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://valenciabasketcup.com/index.html</loc>
+    <loc>https://valenciabasketcup.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://valenciabasketcup.com/torneos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/torneos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/torneos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/torneos.html"/>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://valenciabasketcup.com/torneo-vbc.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/torneo-vbc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/torneo-vbc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/torneo-vbc.html"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://valenciabasketcup.com/torneo-vic.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/torneo-vic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/torneo-vic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/torneo-vic.html"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://valenciabasketcup.com/torneo-vsc.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/torneo-vsc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/torneo-vsc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/torneo-vsc.html"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://valenciabasketcup.com/training-stages.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/training-stages.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/training-stages.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/training-stages.html"/>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://valenciabasketcup.com/instalaciones.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/instalaciones.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/instalaciones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/instalaciones.html"/>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -82,16 +103,25 @@
   </url>
   <url>
     <loc>https://valenciabasketcup.com/guia-clubes.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/guia-clubes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/guia-clubes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/guia-clubes.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://valenciabasketcup.com/pagos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/pagos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/pagos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/pagos.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://valenciabasketcup.com/contacto.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/contacto.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -109,5 +139,85 @@
     <loc>https://valenciabasketcup.com/cookies.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://valenciabasketcup.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://valenciabasketcup.com/en/torneos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/torneos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/torneos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/torneos.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://valenciabasketcup.com/en/torneo-vbc.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/torneo-vbc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/torneo-vbc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/torneo-vbc.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://valenciabasketcup.com/en/torneo-vic.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/torneo-vic.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/torneo-vic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/torneo-vic.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://valenciabasketcup.com/en/torneo-vsc.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/torneo-vsc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/torneo-vsc.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/torneo-vsc.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://valenciabasketcup.com/en/training-stages.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/training-stages.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/training-stages.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/training-stages.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://valenciabasketcup.com/en/instalaciones.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/instalaciones.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/instalaciones.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/instalaciones.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://valenciabasketcup.com/en/guia-clubes.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/guia-clubes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/guia-clubes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/guia-clubes.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://valenciabasketcup.com/en/pagos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/pagos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/pagos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/pagos.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://valenciabasketcup.com/en/contacto.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/contacto.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

@@ -4,9 +4,9 @@
   try {
     var css = document.createElement('style');
     css.textContent =
-      '.nav__links a[href="pagos.html"]{background:#FF6B00;color:#fff!important;padding:9px 16px;border-radius:4px}' +
-      '.nav__links a[href="pagos.html"]::after{display:none!important}' +
-      '.nav__links a[href="pagos.html"]:hover{filter:brightness(1.1)}' +
+      '.nav__links a[href$="pagos.html"]{background:#FF6B00;color:#fff!important;padding:9px 16px;border-radius:4px}' +
+      '.nav__links a[href$="pagos.html"]::after{display:none!important}' +
+      '.nav__links a[href$="pagos.html"]:hover{filter:brightness(1.1)}' +
       '.vbc-whatsapp{position:fixed;right:20px;bottom:150px;z-index:8000;width:54px;height:54px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(37,211,102,.45);transition:transform .2s}' +
       '.vbc-whatsapp:hover{transform:scale(1.08)}' +
       '.vbc-whatsapp svg{width:30px;height:30px;fill:#fff}' +
@@ -15,7 +15,8 @@
 
     var a = document.createElement('a');
     a.className = 'vbc-whatsapp';
-    a.href = 'https://wa.me/34670386418?text=' + encodeURIComponent('Hola, quiero información para inscribir a mi equipo en Valencia Basket Cup.');
+    var isEn = (document.documentElement.lang || '').slice(0, 2) === 'en';
+    a.href = 'https://wa.me/34670386418?text=' + (isEn ? 'Hi%2C%20I%27d%20like%20info%20about%20the%20tournaments%20(WEB)' : 'Hola%2C%20quiero%20info%20de%20los%20torneos%20(WEB)');
     a.target = '_blank';
     a.rel = 'noopener';
     a.setAttribute('aria-label', 'WhatsApp');

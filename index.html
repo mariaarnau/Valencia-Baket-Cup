@@ -9,11 +9,14 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <title>Valencia Basket Cup | Torneos de baloncesto base en Valencia 2027</title>
   <meta name="description" content="Torneos internacionales de baloncesto base en Valencia: VBC (enero), VIC (marzo) y VSC (junio). U10–U19. ¡Inscribe a tu equipo!" />
-  <link rel="canonical" href="https://valenciabasketcup.com/index.html" />
+  <link rel="canonical" href="https://valenciabasketcup.com/" />
+  <link rel="alternate" hreflang="es" href="https://valenciabasketcup.com/" />
+  <link rel="alternate" hreflang="en" href="https://valenciabasketcup.com/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://valenciabasketcup.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Valencia Basket Cup | Torneos de baloncesto base en Valencia 2027" />
   <meta property="og:description" content="Torneos internacionales de baloncesto base en Valencia: VBC (enero), VIC (marzo) y VSC (junio). U10–U19. ¡Inscribe a tu equipo!" />
-  <meta property="og:url" content="https://valenciabasketcup.com/index.html" />
+  <meta property="og:url" content="https://valenciabasketcup.com/" />
   <meta property="og:image" content="https://valenciabasketcup.com/Daniel-Rueda_ERRE-arquitectura_Lalqueria-del-Basket_23.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Valencia Basket Cup | Torneos de baloncesto base en Valencia 2027" />
@@ -22,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Montserrat:wght@300;400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=5" />
+  <link rel="stylesheet" href="css/style.css?v=6" />
   <link rel="stylesheet" href="css/vbc-anuncio.css" />
   <meta name="google-site-verification" content="yQ7oJ29JGEiIZCDrNEfper8d47OfvKdvm8myFHn9LPM" />
   <script type="application/ld+json">
@@ -67,7 +70,7 @@
   <!-- NAV -->
   <nav class="nav" id="navbar">
     <div class="nav__logo">
-      <a href="index.html"><span class="nav__logo-vbc">VBC</span></a>
+      <a href="/"><span class="nav__logo-vbc">VBC</span></a>
       <span class="nav__logo-text">Valencia Basket Cup</span>
     </div>
     <ul class="nav__links">
@@ -81,7 +84,7 @@
       <li><a href="contacto.html" data-i18n="nav-contacto">Contacto</a></li>
     </ul>
     <div class="nav__sponsors">
-      <a href="https://roeventos.com" target="_blank" rel="noopener"><img src="RO (CALIDAD) (1).png" alt="Valencia Basket" class="nav__sponsor-logo" /></a>
+      <a href="https://roeventos.com" target="_blank" rel="noopener"><img src="RO (CALIDAD) (1).png" alt="R&O Eventos" class="nav__sponsor-logo" /></a>
     </div>
     <button class="nav__burger" id="burger" aria-label="Menú">
       <span></span><span></span><span></span>
@@ -91,15 +94,15 @@
   <!-- HERO -->
   <section class="hero" id="inicio">
     <div class="hero__bg">
-      <img src="hero-slide-1.jpg" alt="Valencia Basket Cup" class="hero__img hero__slide hero__slide--active" />
-      <img src="hero-slide-2.jpg" alt="Valencia Basket Cup" class="hero__img hero__slide" />
-      <img src="hero-slide-3.jpg" alt="Valencia Basket Cup" class="hero__img hero__slide" />
-      <img src="hero-slide-4.jpg" alt="Valencia Basket Cup" class="hero__img hero__slide" />
-      <img src="hero-slide-5.jpg" alt="Valencia Basket Cup" class="hero__img hero__slide" />
+      <img src="hero-slide-1.jpg" alt="Jugador lanzando a canasta durante un partido de la Valencia Basket Cup" class="hero__img hero__slide hero__slide--active" />
+      <img src="hero-slide-2.jpg" alt="Trofeos y banderas de los equipos participantes en L'Alqueria del Basket" class="hero__img hero__slide" />
+      <img src="hero-slide-3.jpg" alt="Niños con la bandera de su equipo en el desfile de apertura del torneo" class="hero__img hero__slide" />
+      <img src="hero-slide-4.jpg" alt="Equipos de distintos países con sus banderas en la ceremonia de apertura" class="hero__img hero__slide" />
+      <img src="hero-slide-5.jpg" alt="Jugadoras celebrando un trofeo en la Valencia International Cup" class="hero__img hero__slide" />
       <div class="hero__overlay"></div>
     </div>
     <div class="hero__content">
-      <p class="hero__eyebrow reveal" data-i18n="hero-eyebrow">El torneo de baloncesto más prestigioso del Mediterráneo</p>
+      <p class="hero__eyebrow reveal" data-i18n="hero-eyebrow">Torneos internacionales de baloncesto base en Valencia</p>
       <h1 class="hero__title reveal">
         <span class="hero__title-line">Valencia</span>
         <span class="hero__title-line hero__title-line--accent">Basket</span>
@@ -172,25 +175,26 @@
   </section>
 
   <!-- CONTADOR -->
+  <!-- [[PENDIENTE: confirmar las cifras reales (jugadores 5.000+, equipos 320+, ediciones 12+, países 28+). Se han dejado las que había. La cifra final está escrita en el HTML (texto oculto .sr-only) y la animación desde 0 no se ha tocado.]] -->
   <section class="contador">
     <div class="contador__inner reveal">
       <div class="contador__item">
-        <span class="contador__num" data-target="5000">0</span>
+        <span class="contador__num" data-target="5000" aria-hidden="true">0</span><span class="sr-only">5.000+</span>
         <span class="contador__label" data-i18n="contador-jugadores">Jugadores</span>
       </div>
       <div class="contador__divider"></div>
       <div class="contador__item">
-        <span class="contador__num" data-target="320">0</span>
+        <span class="contador__num" data-target="320" aria-hidden="true">0</span><span class="sr-only">320+</span>
         <span class="contador__label" data-i18n="contador-equipos">Equipos</span>
       </div>
       <div class="contador__divider"></div>
       <div class="contador__item">
-        <span class="contador__num" data-target="12">0</span>
+        <span class="contador__num" data-target="12" aria-hidden="true">0</span><span class="sr-only">12+</span>
         <span class="contador__label" data-i18n="contador-ediciones">Ediciones</span>
       </div>
       <div class="contador__divider"></div>
       <div class="contador__item">
-        <span class="contador__num" data-target="28">0</span>
+        <span class="contador__num" data-target="28" aria-hidden="true">0</span><span class="sr-only">28+</span>
         <span class="contador__label" data-i18n="contador-paises">Países</span>
       </div>
     </div>
@@ -201,7 +205,8 @@
     <div class="section-header reveal">
       <span class="section-header__tag" data-i18n="worldmap-tag">Internacional</span>
       <h2 class="section-header__title" data-i18n-html="worldmap-title">Equipos de <em>todo el mundo</em></h2>
-      <p class="section-header__sub" data-i18n="worldmap-sub">Más de 28 países han participado en nuestros torneos</p>
+      <!-- [[PENDIENTE: "Más de 28 países" vs. 30 banderas en el mapa; confirmar el número real de países y unificar.]] -->
+    <p class="section-header__sub" data-i18n="worldmap-sub">Más de 28 países han participado en nuestros torneos</p>
     </div>
     <div class="worldmap-wrap reveal">
       <div id="worldMapChart"></div>
@@ -310,7 +315,7 @@
     <div class="patrocinadores__inner">
       <span class="patrocinadores__label" data-i18n="patrocinadores-label">Con el apoyo de</span>
       <div class="patrocinadores__logos">
-        <div class="patrocinadores__logo"><img src="RO (CALIDAD) (1).png" alt="Valencia Basket" /></div>
+        <div class="patrocinadores__logo"><img src="RO (CALIDAD) (1).png" alt="R&O Eventos" /></div>
         <div class="patrocinadores__logo"><img src="VALENCIA INTERNATIONAL CUP (negro).png" alt="Valencia International Cup" /></div>
         
         <div class="patrocinadores__logo"><img src="logo-valencia-turisme.png" alt="València Turisme" /></div>
@@ -344,7 +349,7 @@
       <div class="footer__col">
         <h5 data-i18n="footer-links-title">Links</h5>
         <ul>
-          <li><a href="index.html" data-i18n="footer-link-inicio">Inicio</a></li>
+          <li><a href="/" data-i18n="footer-link-inicio">Inicio</a></li>
           <li><a href="galeria.html" data-i18n="footer-link-galeria">Galería</a></li>
           <li><a href="torneos.html" data-i18n="footer-link-torneos">Torneos</a></li>
           <li><a href="guia-clubes.html" data-i18n="g-footer">Guía para clubes</a></li>
@@ -416,7 +421,7 @@
     <button class="lang-switcher__toggle" id="langToggle" aria-label="Cambiar idioma">🌐</button>
     <div class="lang-switcher__dropdown">
       <button class="lang-switcher__btn active" data-lang="es"><span class="ls-flag">🇪🇸</span><span class="ls-name">Español</span></button>
-      <button class="lang-switcher__btn" data-lang="en"><span class="ls-flag">🇬🇧</span><span class="ls-name">English</span></button>
+      <a class="lang-switcher__btn" data-lang="en" href="/en/" hreflang="en" onclick="event.stopImmediatePropagation();try{localStorage.setItem('vbc-lang','en')}catch(e){}"><span class="ls-flag">🇬🇧</span><span class="ls-name">English</span></a>
       <button class="lang-switcher__btn" data-lang="fr"><span class="ls-flag">🇫🇷</span><span class="ls-name">Français</span></button>
       <button class="lang-switcher__btn" data-lang="it"><span class="ls-flag">🇮🇹</span><span class="ls-name">Italiano</span></button>
       <button class="lang-switcher__btn" data-lang="pt"><span class="ls-flag">🇵🇹</span><span class="ls-name">Português</span></button>
@@ -463,7 +468,7 @@
     </button>
   </div>
 
-  <script src="js/main.js?v=17"></script>
+  <script src="js/main.js?v=18"></script>
   <!-- MAPA MUNDIAL -->
   <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
@@ -836,6 +841,6 @@
     })();
   </script>
   <script src="js/maintenance.js"></script>
-  <script src="js/vbc-extras.js" defer></script>
+  <script src="js/vbc-extras.js?v=2" defer></script>
 </body>
 </html>

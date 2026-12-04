@@ -1,0 +1,28 @@
+NO SUBIR ESTE ARCHIVO A LA WEB. Es una nota para pegar un bloque en el .htaccess que YA existe en el hosting.
+
+Cómo hacerlo (wePanel > Administrador de archivos > valenciabasketcup.com > .htaccess):
+ 1. Haz una copia de seguridad del .htaccess actual (descárgalo o duplícalo como .htaccess.bak).
+ 2. Pega el bloque de abajo AL PRINCIPIO del archivo, antes del resto de reglas, y guarda.
+ 3. Comprueba en el navegador (ventana privada):
+      http://valenciabasketcup.com           -> debe acabar en https://valenciabasketcup.com/
+      https://www.valenciabasketcup.com      -> debe acabar en https://valenciabasketcup.com/
+      https://valenciabasketcup.com/index.html -> debe acabar en https://valenciabasketcup.com/
+      https://valenciabasketcup.com/en/index.html -> debe acabar en https://valenciabasketcup.com/en/
+ 4. Si algo falla (error 500), restaura la copia .bak.
+ Si el .htaccess ya tiene un bloque "RewriteEngine On", no repitas esa línea: pega solo las reglas.
+
+# --- INICIO bloque redirecciones ---
+RewriteEngine On
+
+# 1) www -> sin www (y fuerza https)
+RewriteCond %{HTTP_HOST} ^www\.valenciabasketcup\.com$ [NC]
+RewriteRule ^(.*)$ https://valenciabasketcup.com/$1 [R=301,L]
+
+# 2) http -> https
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://valenciabasketcup.com/$1 [R=301,L]
+
+# 3) /index.html -> /   y   /en/index.html -> /en/
+RewriteCond %{THE_REQUEST} \s/(en/)?index\.html[\s?] [NC]
+RewriteRule ^(en/)?index\.html$ /$1 [R=301,L]
+# --- FIN bloque redirecciones ---
